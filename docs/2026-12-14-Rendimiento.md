@@ -1,15 +1,17 @@
-[← Índice](../README.md)
+**English** | [Español](2026-12-14-Rendimiento.es.md)
 
-# Recuperación del panel y ajustes de rendimiento
+[← Project index](../README.md)
 
-14 de diciembre de 2026 · **Observación**
+# Dashboard recovery and performance tuning
 
-Revisé la conexión de la máquina virtual tras perder el acceso al panel. Más tarde revisé los recursos asignados por la demora al transcribir.
+December 14, 2026 · **Observed**
 
-## Resultado
+After losing access to the dashboard, I checked the VM’s network connection. Later I reviewed its resource allocation because transcription was slow.
 
-Recuperé el acceso y percibí una mejora tras el reinicio. No registré tiempos comparables para atribuir el cambio a un ajuste concreto.
+## Result
 
-## Siguiente comprobación
+I regained access. Responses felt faster after a restart, but I had no comparable timings to isolate the cause.
 
-Repetir la misma frase varias veces y comparar latencias.
+## Next check
+
+Repeat the same phrase several times and compare latency.

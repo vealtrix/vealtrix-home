@@ -1,15 +1,17 @@
-[← Índice](../README.md)
+**English** | [Español](2026-12-12-Dispositivos.es.md)
 
-# Selección de dispositivos
+[← Project index](../README.md)
 
-12 de diciembre de 2026 · **Selección**
+# Choosing the hardware
 
-Elegí dos bombillos y un enchufe para comprobar la compatibilidad antes de ampliar el sistema.
+December 12, 2026 · **Selected**
 
-## Resultado
+I chose two bulbs and a smart plug to test compatibility before expanding the setup.
 
-El enchufe permite controlar una lámpara sin cambiar su bombillo. La prueba de integración llegó al día siguiente.
+## Result
 
-## Siguiente comprobación
+The plug lets me control a lamp without replacing its bulb. I tested the integration the next day.
 
-Comprobar que cada dispositivo responde individualmente.
+## Next check
+
+Check that each device responds independently.

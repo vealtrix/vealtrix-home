@@ -1,15 +1,17 @@
-[← Índice](../README.md)
+**English** | [Español](2026-12-13-VirtualBox.es.md)
 
-# Home Assistant OS en VirtualBox
+[← Project index](../README.md)
 
-13 de diciembre de 2026 · **Operativo**
+# Home Assistant OS in VirtualBox
 
-Usé un computador Windows para ejecutar Home Assistant OS en una máquina virtual.
+December 13, 2026 · **Running**
 
-## Resultado
+I ran Home Assistant OS in a virtual machine on a Windows PC.
 
-Pude acceder al panel y comenzar a integrar dispositivos. La configuración consultada el 26 de diciembre muestra 4 GB de RAM, 4 procesadores virtuales, arranque EFI y red en modo puente. Son valores actuales, no necesariamente los del primer arranque.
+## Result
 
-## Siguiente comprobación
+I opened the dashboard and began adding devices. On December 26, the VM had 4 GB of RAM, four virtual CPUs, EFI boot and bridged networking. The initial settings may have differed.
 
-Separar la prueba de arranque de la prueba de acceso desde el navegador.
+## Next check
+
+Test the VM startup and browser access separately.
