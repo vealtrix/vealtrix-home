@@ -1,50 +1,52 @@
-# Vealtrix Home · Historial del proyecto
+**English** | [Español](HISTORY.es.md) · [Project index](README.md)
 
-Este registro reconstruye las pruebas de diciembre de 2026 a partir de notas de trabajo y capturas. Las fechas indican cuándo se documentó cada avance. El código original de cada fecha no se ha recuperado.
+# Vealtrix Home · Project history
 
-## 2026-12-06 · Primer diseño
+I reconstructed these December 2026 tests from notes and screenshots. Dates reflect when I documented each milestone. I haven’t recovered the original code for each date.
 
-El proyecto empezó con dos frases para controlar la casa por voz, «Ya llegué» y «A dormir». La primera meta fue combinar iluminación y respuestas habladas.
+## December 6 · Initial design
 
-## 2026-12-12 · Selección de dispositivos
+Two phrases inspired this project — “Ya llegué” (I’m home) and “A dormir” (Time for bed). I wanted to combine lighting changes with spoken replies.
 
-Se eligieron dos bombillos y un enchufe para probar la integración antes de ampliar el sistema.
+## December 12 · Device selection
 
-## 2026-12-13 · Home Assistant y primera escena
+I chose two bulbs and a smart plug to test compatibility before expanding the system.
 
-- Home Assistant OS quedó operativo en VirtualBox sobre Windows.
-- Se probaron dos bombillos y un enchufe mediante Smart Life y Tuya. Se añadieron dos televisores Samsung.
-- Se guardó y probó la escena «Ya llegué» con dos fuentes de luz. Después se ejecutó la automatización que activa la escena y prepara una respuesta de bienvenida.
-- Comenzó la instalación de Whisper.
+## December 13 · Home Assistant and the first scene
 
-## 2026-12-14 · Control por voz
+- I got Home Assistant OS running in VirtualBox on Windows.
+- I tested two bulbs and a smart plug through Smart Life and Tuya, then added two Samsung TVs.
+- I saved and tested the “Ya llegué” scene with two lights. Then I ran the automation that activates the scene and prepares a welcome message.
+- I started installing Whisper.
 
-- Se integraron Whisper para reconocer voz y Piper para sintetizarla. Se probó Assist en dispositivos móviles.
-- Se recuperó el acceso al panel tras una interrupción de red. Se revisaron los recursos de la máquina virtual por la demora al transcribir.
-- Se obtuvo una respuesta hablada al decir «Ya llegué».
-- Se configuró «A dormir» para apagar dos luces y responder con una despedida. Añadir «adormir» permitió reconocer una variante de la transcripción. Se confirmó la respuesta y quedó por verificar el estado final de ambas luces.
+## December 14 · Voice control
 
-## 2026-12-15 · Conectividad
+- I integrated Whisper for speech recognition and Piper for speech synthesis, then tested Assist on mobile devices.
+- I regained dashboard access after a network interruption and reviewed the VM resources because transcription was slow.
+- I heard a spoken reply when I said “Ya llegué”.
+- I configured “A dormir” to switch off two lights and say goodnight. Adding “adormir” as an alternative trigger handled a transcription variant. I confirmed the spoken reply and still need to verify both lights.
 
-Se registró una pérdida de conexión en un televisor. El 18 ya se había recuperado. La causa quedó sin determinar.
+## December 15 · Connectivity
 
-## 2026-12-18 · Iluminación, voz y TV
+A TV lost connectivity. It had recovered by December 18. The cause remains unknown.
 
-| Prueba | Resultado |
+## December 18 · Lighting, voice and TV
+
+| Test | Result |
 | --- | --- |
-| Transcripción local en iPad, español de Colombia | Respuesta inicial más rápida. Sin medición de tiempos. |
-| Activar Assist con «Dante» | Funcionó la primera vez. Las repeticiones fueron intermitentes. |
-| Modo relax | Prueba satisfactoria en Assist con la luz del dormitorio configurada en tono cálido al 20 %. |
-| Control del televisor | Volumen ajustado desde Home Assistant con el equipo encendido. |
-| Wake on LAN | Botón vinculado. El televisor no se encendió durante la prueba. |
-| Modo película | Propuesto para la sala. Pendiente de implementar y probar. |
+| On-device transcription on iPad, Colombian Spanish | The first response felt faster. I didn’t measure latency. |
+| Launch Assist with “Dante” | The first attempt worked. Later attempts were intermittent. |
+| “Modo relax” | The Assist test worked with warm bedroom lighting at 20% brightness. |
+| TV control | I adjusted the volume from Home Assistant while the TV was on. |
+| Wake on LAN | I linked the button, but the TV stayed off during the test. |
+| “Modo película” (Movie mode) | Proposed for the living room. Implementation and testing are pending. |
 
-## 2026-12-26 · Documentación
+## December 26 · Documentation
 
-Se publicó la presentación de Vealtrix en GitHub. Se reconstruyeron los hitos de automatización y se identificaron las pruebas pendientes.
+I published the Vealtrix profile on GitHub, reconstructed the automation milestones and identified the remaining tests.
 
-## Próximas pruebas
+## Next tests
 
-- [ ] Medir por separado la activación por voz y la ejecución de cada rutina.
-- [ ] Confirmar el estado de ambas luces después de «A dormir».
-- [ ] Probar la iluminación de «Modo película» independientemente del encendido del televisor.
+- [ ] Measure voice activation separately from routine execution.
+- [ ] Check both lights after “A dormir”.
+- [ ] Test movie lighting independently of TV power control.
